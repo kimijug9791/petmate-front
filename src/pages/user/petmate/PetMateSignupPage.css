@@ -1,0 +1,451 @@
+/* src/pages/petmate/BecomePetmatePage.css */
+/* 모든 스타일을 #petmate-container 네임스페이스로 강제 */
+
+#petmate-container.petmate-wrap {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 40px;
+  font-family: 'Noto Sans KR', sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background: linear-gradient(180deg, #fff 0%, #fffaf7 100%);
+}
+
+/* 헤더 */
+#petmate-container .petmate-header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+#petmate-container .petmate-title {
+  font-size: 38px;
+  font-weight: 800;
+  background: linear-gradient(#E05353);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 12px;
+}
+
+#petmate-container .petmate-subtitle {
+  font-size: 18px;
+  color: #777;
+  font-weight: 400;
+  margin-bottom: 24px;
+}
+
+#petmate-container .petmate-note {
+  background: #FFF6F2;
+  border: 1px solid #FFD4C2;
+  border-radius: 12px;
+  padding: 14px 22px;
+  font-size: 15px;
+  color: #E05353;
+  display: inline-block;
+}
+
+/* 폼 */
+#petmate-container .petmate-form {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+/* 섹션 */
+#petmate-container .form-section {
+  background: #fff;
+  border-radius: 18px;
+  padding: 32px;
+  border: 1px solid #f2f2f2;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease;
+}
+
+#petmate-container .form-section:hover {
+  transform: translateY(-2px);
+}
+
+#petmate-container .section-title {
+  font-size: 21px;
+  font-weight: 600;
+  color: #E05353;
+  margin-bottom: 24px;
+  border-bottom: 2px solid #FFE1D6;
+  padding-bottom: 12px;
+}
+
+/* 폼 그룹 */
+#petmate-container .form-group {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+#petmate-container .form-label {
+  font-size: 15px;
+  font-weight: 500;
+  color: #444;
+  margin-bottom: 8px;
+  display: block;
+}
+
+#petmate-container .petmate-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 24px;
+  row-gap: 20px;
+}
+
+/* 입력 필드 */
+#petmate-container .form-input,
+#petmate-container .form-select {
+  width: 90%;
+  border: 1.8px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 10px 5px;
+  font-size: 16px;
+  transition: all 0.25s ease;
+}
+
+#petmate-container .form-input::placeholder {
+  color: #aaa;
+}
+
+#petmate-container .form-input:focus,
+#petmate-container .form-select:focus {
+  outline: none;
+  border-color: #EB9666;
+  box-shadow: 0 0 0 4px rgba(235,150,102,0.15);
+}
+
+#petmate-container .form-select {
+  appearance: none;
+  background-image: url("data:image/svg+xml;utf8,<svg fill='gray' height='18' viewBox='0 0 24 24' width='18' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  background-size: 16px;
+  padding-right: 40px;
+}
+
+/* 드롭존 */
+#petmate-container .drop-zone {
+  border: 2px dashed #eb9666;
+  border-radius: 16px;
+  padding: 32px;
+  text-align: center;
+  cursor: pointer;
+  background: #FFF9F6;
+  transition: all 0.3s ease;
+}
+
+/* 프로필/자격증 업로드 박스 전용 */
+#petmate-container .image-upload-viewer .simple-upload-area {
+  border: 2px dashed #EB9666;   
+  border-radius: 16px;
+  padding: 32px;
+  text-align: center;
+  cursor: pointer;
+  background: #FFF9F6;          
+  transition: all 0.3s ease;
+}
+
+/* hover / drag-over 효과 */
+#petmate-container .image-upload-viewer .simple-upload-area:hover,
+#petmate-container .image-upload-viewer .simple-upload-area.drag-over {
+  border-color: #E05353;       
+  background: #FFF3F0;          
+  transform: scale(1.02);
+}
+
+/* 업체 사진 업로드 영역 */
+.company_form_section .image_upload_viewer .simple-upload-area {
+  border: 2px dashed #EB9666;
+  border-radius: 16px;
+  padding: 40px 24px;
+  text-align: center;
+  background: #FFF9F6;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.company_form_section .image_upload_viewer .simple-upload-area:hover {
+  border-color: #E05353;
+  background: #FFF3F0;
+  transform: scale(1.02);
+}
+
+/* 업로드 아이콘 느낌 */
+.company_form_section .image_upload_viewer .upload-icon {
+  font-size: 42px;
+  color: #EB9666;
+  margin-bottom: 12px;
+}
+
+.company_form_section .image_upload_viewer .simple-upload-area p {
+  font-size: 15px;
+  font-weight: 500;
+  color: #444;
+  margin: 0;
+}
+
+/* 업로드된 이미지 프리뷰 */
+.company_form_section .image_upload_viewer img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-top: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.25s ease;
+}
+
+.company_form_section .image_upload_viewer img:hover {
+  transform: scale(1.05);
+}
+
+
+/* 안쪽 아이콘/텍스트도 테마 컬러 */
+#petmate-container .image-upload-viewer .simple-upload-area .upload-icon {
+  font-size: 40px;
+  color: #EB9666;
+  margin-bottom: 8px;
+}
+
+#petmate-container .image-upload-viewer .simple-upload-area p {
+  font-size: 16px;
+  font-weight: 500;
+  color: #444;
+}
+
+
+#petmate-container .drop-zone:hover,
+#petmate-container .drop-zone.drag-over {
+  border-color: #E05353;
+  background: #FFF3F0;
+  transform: scale(1.02);
+}
+
+#petmate-container .drop-icon {
+  font-size: 40px;
+  color: #EB9666;
+  margin-bottom: 8px;
+}
+
+#petmate-container .drop-zone p {
+  font-size: 16px;
+  font-weight: 500;
+  color: #444;
+}
+
+/* 이미지 프리뷰 */
+#petmate-container .image-preview {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  margin: 0 auto;
+  border-radius: 14px;
+  overflow: hidden;
+}
+#petmate-container .image-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#petmate-container .image-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+#petmate-container .image-preview:hover .image-overlay {
+  opacity: 1;
+}
+
+/* 자격증 프리뷰 */
+#petmate-container .cert-previews {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+#petmate-container .cert-preview {
+  border: 1px solid #eee;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+#petmate-container .cert-info {
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#petmate-container .remove-cert-btn {
+  background: #E05353;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 4px 8px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+/* 칩 */
+#petmate-container .chip-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+#petmate-container .chip {
+  padding: 10px 20px;
+  border: 1.8px solid #eee;
+  border-radius: 30px;
+  background: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+#petmate-container .chip:hover {
+  border-color: #EB9666;
+  background: #FFF6F2;
+  color: #E05353;
+}
+
+#petmate-container .chip.active {
+  background: linear-gradient(135deg, #EB9666, #E05353);
+  color: #fff;
+  border-color: transparent;
+  box-shadow: 0 4px 12px rgba(235,150,102,0.35);
+}
+
+/* 체크박스 */
+#petmate-container .form-check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+#petmate-container .form-check input[type="checkbox"] {
+  accent-color: #EB9666;
+  width: 18px;
+  height: 18px;
+}
+
+/* 버튼 */
+#petmate-container .btn-primary,
+#petmate-container .btn-secondary {
+  padding: 14px 32px;
+  border-radius: 40px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.company_form_btn .submit_btn {
+  background: linear-gradient(135deg, #EB9666, #E05353);
+  color: #fff;
+  border: none;
+  /* padding: 14px 32px; */
+  /* border-radius: 40px; */
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(235,150,102,0.3);
+  transition: all 0.3s ease;
+}
+
+.company_form_btn .submit_btn:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, #E05353, #EB9666);
+  box-shadow: 0 10px 24px rgba(235,150,102,0.4);
+}
+
+
+#petmate-container .btn-primary {
+  background: linear-gradient(135deg, #EB9666, #E05353);
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(235,150,102,0.3);
+  margin: 0 20px 0px 0px;
+}
+
+#petmate-container .btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(235,150,102,0.4);
+}
+
+#petmate-container .btn-secondary {
+  background: #fff;
+  color: #E05353;
+  border: 2px solid #E05353;
+}
+
+#petmate-container .btn-secondary:hover {
+  background: #FFF6F2;
+}
+
+/* === Radix 모달 전용 === */
+.radix-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(3px);
+  z-index: 1000;
+}
+
+.radix-content {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 90%;
+  max-width: 480px;
+  background: #fff;
+  border-radius: 20px;
+  padding: 32px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  z-index: 1001;
+}
+
+.modal-icon {
+  font-size: 48px;
+  margin-bottom: 16px; 
+}
+
+
+.modal-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #E05353;
+  margin-bottom: 12px;
+}
+
+.modal-desc {
+  font-size: 15px;
+  color: #666;
+  margin-top: 8px;
+}
+
+/* 반응형 */
+@media (max-width: 768px) {
+  #petmate-container.petmate-wrap { padding: 20px; }
+  #petmate-container .petmate-title { font-size: 32px; }
+  #petmate-container .form-section { padding: 24px; }
+  #petmate-container .btn-primary,
+  #petmate-container .btn-secondary { width: 100%; }
+}
